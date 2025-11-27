@@ -1,0 +1,18 @@
+# Файлы Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Базы данных
+*.db
+*.sqlite3
+
+# Файлы ОС
+.DS_Store
+Thumbs.db
+
+# Файлы сборки
+build/
+dist/
+*.exe
